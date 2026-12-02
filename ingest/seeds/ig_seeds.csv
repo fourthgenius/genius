@@ -1,0 +1,129 @@
+city,neighborhood_or_region,entity_name,category,music_genres,instagram_handle,handle_confidence,ticketing_sources,priority_tier,notes
+Pan-India,All Metros,SOCIAL,Venue Chain,"Multi-genre, Indie, Electronic, Hip-Hop, Bollywood",socialoffline,verified,"SortMyScene, SkillBox, District",P1,"High-frequency weekly gigs across Mumbai, Delhi, Bengaluru, Pune, Hyderabad, Kolkata, Chennai"
+Pan-India,All Metros,Live at SOCIAL,Venue Chain / IP,"Indie, Electronic, Live Bands, Hip-Hop",live.at.social,verified,"SkillBox, District",P1,Dedicated music programming handle for SOCIAL outlets
+Pan-India,All Metros,SortMyScene,Ticketing / Aggregator,"Techno, House, Bollywood, Live Gigs, Hip-Hop",sortmyscene,verify_via_api,SortMyScene,P1,Partners with 2500+ promoters; huge snowball hub via caption mentions
+Pan-India,All Metros,SkillBox,Ticketing / Aggregator,"Indie, Rock, Metal, Electronic, Jazz, Regional",skillboxofficial,verify_via_api,SkillBox,P1,"Strong indie, metal, and live-band organizer ecosystem"
+Pan-India,All Metros,Lollapalooza India,Festival,"Rock, Pop, Indie, Hip-Hop, EDM",lollaindia,verified,BookMyShow,P1,Major annual multi-genre festival in Mumbai
+Pan-India,All Metros,Rolling Loud India,Festival,"Hip-Hop, Rap",rollingloudindia,verified,"District, BookMyShow",P1,Major international hip-hop festival in Navi Mumbai
+Pan-India,All Metros,NH7 Weekender,Festival,"Indie, Rock, Hip-Hop, Electronic, Folk",nh7.weekender,verified,"District, SkillBox",P1,Also check @nh7dotin for festival announcements
+Pan-India,All Metros,NH7 (nh7dotin),Festival / Media,"Indie, Rock, Hip-Hop, Electronic",nh7dotin,verified,District,P1,Official NH7 Weekender sister handle
+Pan-India,All Metros,Echoes of Earth,Festival,"Electronic, Indie, World, Jazz, Folk",echoesofearthfestival,verified,"BookMyShow, District",P1,Major Bengaluru music festival; tags dozens of artists & collectives
+Pan-India,All Metros,DGTL India,Festival,"Techno, House, Electronic",dgtl.india.official,verified,"SkillBox, SortMyScene",P1,Mumbai & Bengaluru electronic music festival
+Pan-India,All Metros,Sunburn Festival,Festival / Promoter,"EDM, Techno, House, Commercial",sunburnfestival,verify_via_api,BookMyShow,P1,Largest EDM IP; Arena & Campus tours across all metros
+Pan-India,All Metros,Boxout.fm,Radio / Collective,"Underground Electronic, Hip-Hop, Jazz, Bass, Indie",boxoutfm,verified,"SkillBox, SortMyScene",P1,"Massive underground snowball hub across Delhi, Mumbai, BLR, Goa"
+Pan-India,All Metros,Boxout Daily,Radio / Collective,"Underground Electronic, Hip-Hop, Indie",boxoutdaily,verified,SkillBox,P2,Sister page of Boxout.fm highlighting gigs and mixes
+Pan-India,All Metros,Qilla Records,Record Label / Collective,"Techno, Minimal, Electronica",qillarecords,verified,"SortMyScene, SkillBox",P1,Leading Indian underground techno label & showcase host
+Pan-India,All Metros,KRUNK,Promoter / Agency,"Electronic, Bass, Hip-Hop, Indie, Techno",krunklive,verify_via_api,"SkillBox, SortMyScene",P1,Mumbai-based bookings & touring agency running gigs pan-India
+Pan-India,All Metros,sLick!,Promoter,"Techno, Progressive, Melodic House",slicklive,verify_via_api,"SortMyScene, SkillBox",P1,"Major electronic touring promoter across Mumbai, BLR, Hyd, Indore, Goa"
+Pan-India,All Metros,Team Innovation,Promoter,"EDM, Bollywood, Punjabi, Commercial, Techno",teaminnovation,verify_via_api,"BookMyShow, SortMyScene",P1,Large-scale arena concerts and club takeovers
+Pan-India,All Metros,Wild City,Media / Collective,"Electronic, Indie, Alternative, Experimental",wildcityindia,verify_via_api,SkillBox,P1,Curators behind Magnetic Fields & pan-India indie/electronic listings
+Pan-India,All Metros,Magnetic Fields / Nomads,Festival,"Electronic, Indie, Ambient, World",magneticfieldsfestival,verify_via_api,Official Site,P2,Flagship boutique festival and Nomads offshoots
+Pan-India,All Metros,Submerge,Promoter,"EDM, Techno, House, Trance",submergeindia,verify_via_api,"BookMyShow, SortMyScene",P1,Touring international DJ promoter
+Pan-India,All Metros,Ziro Festival of Music,Festival,"Indie, Folk, Rock, Alternative",zirofestival,verify_via_api,Official Site,P2,Major indie festival with touring pre-parties in Tier-1 cities
+Pan-India,All Metros,Hard Rock Cafe India,Venue Chain,"Rock, Tribute Bands, Bollywood, Acoustic",hardrockcafeindia,verify_via_api,"BookMyShow, District",P1,"Weekly live band shows in Mumbai, Delhi, BLR, Hyd, Pune, Kolkata, Chennai"
+Pan-India,All Metros,Kaha Jaun,Event Aggregator,"Multi-genre, Nightlife, Live Music",kahajaun,verified,Various,P2,Active nightlife discovery page for snowballing
+Pan-India,All Metros,Sofar Sounds India,Collective,"Indie, Acoustic, Singer-Songwriter, Folk",sofarsounds,verify_via_api,Sofar Website,P2,"Search city chapters e.g. sofarsoundsmumbai, sofarsoundsdelhi, sofarsoundsblr"
+Pan-India,All Metros,Bandland,Festival / Touring IP,"Rock, Metal, Alternative",bandlandindia,verify_via_api,BookMyShow,P1,Rock/metal festival and touring shows in Bengaluru & Mumbai
+Mumbai,Lower Parel,antiSOCIAL Mumbai,Live Venue / Club,"Techno, Indie, Hip-Hop, Metal, Experimental",antisocialoffline,verified,"SkillBox, SortMyScene, District",P1,Flagship live music and underground club venue in India
+Mumbai,Bandra,Bonobo,Club / Bar,"House, Techno, Disco, Indie, Funk",bonobobandra,verify_via_api,"SortMyScene, SkillBox",P1,Iconic Bandra terrace bar hosting DJ nights & live acts
+Mumbai,Mahalaxmi,G5A Warehouse,Cultural Center,"Classical, Jazz, Experimental, Indie, World",g5afoundation,verify_via_api,"BookMyShow, Official Site",P1,Curated intimate concerts & performing arts
+Mumbai,Nariman Point,NCPA Mumbai,Cultural Center,"Hindustani Classical, Western Classical, Jazz, Sufi",ncpamumbai,verify_via_api,"BookMyShow, Official Site",P1,"Premier classical, jazz, and orchestral auditoriums"
+Mumbai,Charni Road,Royal Opera House Mumbai,Cultural Center,"Classical, Opera, Jazz, Indie, Acoustic",royaloperahousemumbai,verify_via_api,"BookMyShow, District",P1,Historic concert venue with high-culture music calendar
+Mumbai,Juhu,Prithvi Theatre,Cultural Center,"Folk, Classical, Acoustic, Theatre Music",prithvitheatre,verify_via_api,BookMyShow,P2,Regular musical evenings and annual festival
+Mumbai,Andheri / Bandra,Dragonfly Experience Mumbai,Club,"Bollywood, Commercial, EDM, Afro House",dragonflyexperiencemumbai,verify_via_api,"SortMyScene, District",P1,High-frequency club programming with Team Innovation
+Mumbai,Khar,Raasta Bombay,Bar / Live Venue,"Reggae, Hip-Hop, Techno, Acoustic, Live Bands",raastabombay,verify_via_api,"SortMyScene, SkillBox",P1,"Frequent live gigs, techno nights, and hip-hop cyphers"
+Mumbai,BKC / Lower Parel,NMACC (Nita Mukesh Ambani Cultural Centre),Cultural Center,"Classical, World, Bollywood, Musicals, Jazz",nmacc.india,verify_via_api,"BookMyShow, Official Site",P1,Major ticketed concerts and international recitals
+Mumbai,Bandra,Veranda / The Habitat,Live Venue / Cafe,"Indie, Acoustic, Singer-Songwriter, Open Mic",indiehabitat,verify_via_api,"BookMyShow, SkillBox",P1,Strong indie music & open mic hub
+Mumbai,Worli,Bastian At The Top,Club / Lounge,"Afro House, Commercial, Techno, Melodic",bastianmumbai,verify_via_api,Direct / RSVP,P2,High-profile DJ nights and sundowners
+Mumbai,Andheri,Kitty Su Mumbai,Club,"EDM, Techno, Commercial, Drag/Pop",kittysuindia,verified,"SortMyScene, BookMyShow",P1,Shared pan-India handle covering Delhi & Mumbai
+Mumbai,Lower Parel,KMC / Todi Mill Social,Cafe / Bar,"Indie, Jazz, Vinyl Nights, Electronic",todimillsocial,verify_via_api,"District, SkillBox",P2,Regular curated music nights
+Mumbai,Bandra,Chai & Why / Subko / Listening Rooms,Listening Bar / Collective,"Vinyl, Jazz, Ambient, Indie",therecordroommumbai,verify_via_api,"SkillBox, RSVP",P2,Representative of Mumbai vinyl/listening bar circuit
+Mumbai,Juhu,Bar Bank Juhu,Club / Lounge,"Bollywood, Commercial, EDM, House",barbankjuhu,verify_via_api,"SortMyScene, District",P2,Active weekend DJ & NYE programming
+Mumbai,Andheri,Bhavishyavani Future Soundz,Promoter / Collective,"Underground Electronic, Techno, Disco, Bass",bhavishyavanifuturesoundz,verify_via_api,"SkillBox, SortMyScene",P1,Pioneering Mumbai underground electronic collective
+Delhi NCR,Safdarjung / Saket / Gurugram,The Piano Man Jazz Club,Live Venue / Jazz Club,"Jazz, Blues, Indie, Rock, Sufi, Bollywood, Fusion",tpmjc,verified,"BookMyShow, Official Site",P1,Hosts live music almost 365 days/year across 3 NCR venues
+Delhi NCR,Connaught Place,Kitty Su Delhi,Club,"Techno, House, EDM, Pop, Commercial",kittysuindia,verified,"SortMyScene, BookMyShow",P1,Flagship Delhi nightclub hosting international DJs
+Delhi NCR,Hauz Khas,Auro Kitchen & Bar,Club / Live Venue,"Techno, House, Hip-Hop, Indie, Punjabi/Desi",aurokitchenbar,verify_via_api,"Ticket Fairy, SkillBox, SortMyScene",P1,Top Delhi underground electronic & showcase venue
+Delhi NCR,Hauz Khas,Summer House Cafe Delhi,Live Venue / Bar,"Indie, Hip-Hop, Electronic, Salsa, Live Bands",summerhousecafe_delhi,verify_via_api,"SkillBox, SortMyScene",P1,Consistent weekly live gigs and DJ nights
+Delhi NCR,Greater Kailash 2,Depot48,Live Venue / Bar,"Indie, Rock, Metal, Blues, Jazz, Sufi, Hip-Hop",depot48,verify_via_api,"Urbanaut, SkillBox, BookMyShow",P1,High-volume live gig calendar across all indie genres
+Delhi NCR,Greater Kailash 2,Firry Open Mic Delhi,Collective / Open Mic,"Acoustic, Indie, Spoken Word",firrymicdel,verified,"LBB, Urbanaut",P2,Active grassroots open mic organizer
+Delhi NCR,Aerocity,Toy Room Delhi,Club,"Hip-Hop, Commercial, Bollywood, EDM",toyroomdelhi,verify_via_api,"SortMyScene, District",P1,High-frequency nightlife club
+Delhi NCR,Chanakyapuri,Privee Delhi,Club,"EDM, Bollywood, Commercial, Techno",priveedelhi,verify_via_api,"SortMyScene, District",P1,Major Delhi superclub
+Delhi NCR,Mehrauli,Diablo Delhi,Club / Lounge,"Afro House, Melodic Techno, Commercial",diablodelhi,verify_via_api,"District, RSVP",P1,Active weekend DJ sets & sundowners
+Delhi NCR,Aerocity,Khubani Delhi,Club / Lounge,"Sufi, Bollywood, Commercial, Live Percussion",khubanidelhi,verify_via_api,"District, SortMyScene",P1,Frequent Sufi & live commercial nights
+Delhi NCR,Chanakyapuri,SOHO Club Delhi,Club,"Techno, Afro House, Commercial, Bollywood",sohoclubdelhi,verify_via_api,"SortMyScene, District",P1,Major late-night club
+Delhi NCR,Vasant Kunj,Keya / Key Nightclub,Club,"EDM, Commercial, Bollywood, Hip-Hop",keynightclubdelhi,verify_via_api,"SortMyScene, District",P1,High-volume club events
+Delhi NCR,Lodhi Road,India Habitat Centre (IHC),Cultural Center,"Hindustani Classical, Carnatic, Sufi, Folk, Jazz",indiahabitatcentre,verify_via_api,"BookMyShow, Official Site",P1,Core Delhi classical and folk music hub
+Delhi NCR,Mandi House,Kamani Auditorium / Shriram Bharatiya Kala Kendra,Cultural Center,"Classical, Ghazals, Folk, Orchestral",sbkkdelhi,verify_via_api,BookMyShow,P2,Major classical concert calendar
+Delhi NCR,Gurugram,Sutra Gastropub / CyberHub,Club / Bar,"Bollywood, Sufi, Live Bands, Commercial",sutragastropub,verify_via_api,"District, SortMyScene",P2,High-frequency Gurugram live nights
+Delhi NCR,Gurugram,Whisky Samba / Imperfecto Shor,Club / Bar,"Bollywood, Commercial, Live Acoustic, Sufi",imperfectoshor,verify_via_api,"District, SortMyScene",P2,Active NCR nightlife chain
+Delhi NCR,Gurugram,Kai Room / Manhattan Bar & Brewery,Club / Live Venue,"Techno, Commercial, Live Rock, Bollywood",kairoomgurgaon,verify_via_api,"SortMyScene, District",P1,Key Gurugram techno & electronic room
+Goa,Vagator,HillTop Goa,Open-Air Club / Festival Venue,"Psytrance, Techno, Electronic",hilltopgoa,verified,"SortMyScene, MadVibes, Official Site",P1,Legendary Goa psytrance & festival venue
+Goa,Chapora / Siolim,House of Chapora,Club / Cultural Space,"Psytrance, Techno, House, Live Jam, Electronic",houseofchapora,verify_via_api,"Official Site, SortMyScene",P1,Daily/nightly lineup during season; posts events directly
+Goa,Vagator,Salud Goa,Club / Lounge,"Techno, Melodic House, Afro House, Electronic",saludgoa,verified,"SortMyScene, SkillBox",P1,Major cliffside electronic music club
+Goa,Vagator,Raeeth Goa,Club,"Techno, Melodic Techno, House, Commercial",raeethgoa,verified,"SortMyScene, District",P1,High-capacity North Goa electronic club
+Goa,Small Vagator,9 Bar Goa,Club,"Psytrance, Techno, Minimal, House",9bar.goa,verified,SortMyScene,P1,Iconic cliffside party venue
+Goa,Small Vagator,Afters by 9 Bar,Promoter / Afterparty,"Techno, Minimal, Deep House",aftersby9bar,verified,SortMyScene,P2,Dedicated after-party series at 9 Bar
+Goa,Small Vagator,Deck by 9 Bar,Venue / IP,"House, Techno, Sundowners",deckby9bar,verified,SortMyScene,P2,Sister programming handle for 9 Bar
+Goa,Vagator,Levels by Sunburn,Club,"EDM, Techno, Commercial, House",levelsbysunburn,verified,"BookMyShow, SortMyScene",P1,Sunburn's permanent Goa club venue
+Goa,Vagator,The Goa Collective Bazaar,Market / Live Venue,"Indie, Acoustic, Reggae, World, Folk",thegoacollectivebazaar,verified,Direct / Walk-in,P2,Weekly HillTop Friday flea market with live bands
+Goa,Siolim,Thalassa Goa,Lounge / Club,"Commercial, House, Live Percussion, Sundowners",thalassagoa,verify_via_api,"District, Direct",P1,High-volume nightly music & entertainment
+Goa,Baga,Hammerzz Nightclub Goa,Club,"EDM, Bollywood, Commercial, Techno",hammerzzgoa,verify_via_api,"SortMyScene, BookMyShow",P1,One of Goa's largest commercial & EDM clubs
+Goa,Arpora,Club Cubana,Club,"Commercial, EDM, Bollywood, Hip-Hop",clubcubanagoa,verify_via_api,"BookMyShow, SortMyScene",P2,Major tourist nightclub in North Goa
+Goa,Vagator,Diaz Pool Club / Romeo Lane Goa,Club / Beach Club,"Afro House, Commercial, Techno, Bollywood",diazgoa,verify_via_api,"SortMyScene, District",P1,Active pool-club DJ lineups
+Goa,Anjuna,Shiva Valley,Beach Shack / Club,"Psytrance, Goa Trance",shivavalleygoa,verify_via_api,"Walk-in, SortMyScene",P1,Famous Tuesday trance parties
+Goa,Anjuna / Morjim,Curlies / Marbela Beach / Bora Bora,Beach Club,"House, Techno, Commercial, Chillout",marbelabeach,verify_via_api,SortMyScene,P2,Seasonal beach club sundowners
+Goa,Panjim / Assagao,For The Record Vinyl Bar,Listening Bar,"Vinyl, Jazz, Funk, Soul, World",fortherecordgoa,verify_via_api,Direct / RSVP,P2,Curated vinyl & intimate listening sessions
+Goa,Morjim / Mandrem,Mambos / Tito's / Cafe Lilliput,Club / Beach Venue,"Commercial, Trance, House, Live Bands",cafelilliputanjuna,verify_via_api,SortMyScene,P2,Classic Anjuna party spot
+Bengaluru,Koramangala,Sunburn Union,Club / Arena,"EDM, Psytrance, Techno, Bollywood, Commercial",sunburnunion,verify_via_api,"District, SortMyScene, 8club",P1,Massive venue hosting touring international DJs & themed nights
+Bengaluru,Indiranagar,The Humming Tree,Live Venue / Cultural Space,"Indie, Rock, Jazz, Electronic, Experimental",the_hummingtree,verified,"SkillBox, BookMyShow",P1,Iconic Bengaluru independent music brand
+Bengaluru,Whitefield,Windmills Craftworks,Jazz Club / Microbrewery,"Jazz, Blues, Carnatic Fusion, Indie, Acoustic",windmillscraftworks,verify_via_api,"Official Site, BookMyShow",P1,Premier sit-down jazz & live music theatre
+Bengaluru,Koramangala,Fandom at Gilly's Redefined,Live Venue,"Rock, Metal, Indie, Hip-Hop, Tribute Bands",fandomatgillys,verify_via_api,"SkillBox, BookMyShow",P1,Major dedicated live-band stage (check active calendar)
+Bengaluru,Koramangala / Indiranagar,Hypewave Culture,Promoter / Collective,"Psytrance, Techno, EDM, Club Nights",hypewaveculture,verified,"8club, SortMyScene",P1,Active Bengaluru nightlife & international DJ promoter
+Bengaluru,Citywide,Hey Bengaluru,City Event Aggregator,"Multi-genre, Club Nights, Live Music",heybengaluru_,verified,"District, SortMyScene",P2,Local discovery handle tagging venues & promoters
+Bengaluru,Yelahanka / North BLR,Terraform / District Arena,Open-Air Arena,"EDM, Techno, Rock, Large Concerts",terraformbengaluru,verify_via_api,"District, BookMyShow",P1,Major outdoor concert ground for international headliners
+Bengaluru,Indiranagar / MG Road,The Raft / The Blue Room / Magique,Club / Bar,"Techno, House, Commercial, Bollywood, Indie",magiquebengaluru,verify_via_api,"SortMyScene, District",P1,Active weekend DJ & touring gigs
+Bengaluru,Koramangala,Indigo XP,Club / Live Venue,"Rock, Bollywood, Hip-Hop, Techno, Live Bands",indigoxpblr,verify_via_api,"SortMyScene, BookMyShow",P1,High-frequency live gigs and DJ nights
+Bengaluru,Indiranagar,Loft 38 / Bira 91 Taproom,Club / Bar,"Commercial, House, Indie, Acoustic",loft38indiranagar,verify_via_api,"SortMyScene, District",P2,Consistent weekend club/bar music
+Bengaluru,Koramangala,DND - The Venue,Club,"Melodic Techno, House, Progressive, EDM",dndbengaluru,verify_via_api,"SortMyScene, SkillBox",P1,Hosts touring acts with sLick! and major promoters
+Bengaluru,JP Nagar / Indiranagar,Indian Music Experience / Ranga Shankara / Chowdiah Memorial Hall,Cultural Center,"Carnatic, Hindustani Classical, Indie, Fusion",indianmusicexperience,verify_via_api,"BookMyShow, Official Site",P2,Dedicated music museum & concert venue
+Bengaluru,Koramangala,NoLimmits Lounge & Club,Club,"Bollywood, Punjabi, Commercial, South Indian DJ Nights",nolimmitslounge,verify_via_api,"SortMyScene, District",P2,High-frequency commercial & regional dance nights
+Hyderabad,Jubilee Hills / Film Nagar,The Moonshine Project / EXT,Live Venue / Cultural Space,"Indie, Techno, Metal, Hip-Hop, Telugu Bands, Jazz",ext.hyd,verified,"SortMyScene, SkillBox",P1,Hyderabad's premier multi-genre live & underground music hub
+Hyderabad,Jubilee Hills,Tabula Rasa Cafe & Bar,Live Venue / Bar,"Indie, Telugu Live Bands, Acoustic, Rock, DJ Nights",tabularasahyd,verify_via_api,"BookMyShow, District",P1,Consistent live band and acoustic programming
+Hyderabad,Kondapur / Gachibowli,Quake Arena,Superclub / Arena,"EDM, Techno, Bollywood, International DJs",quakearena,verify_via_api,"BookMyShow, SortMyScene, District",P1,DJ Mag Top 100 listed mega-club hosting global headliners
+Hyderabad,Jubilee Hills,Heart Cup Coffee,Cafe / Live Venue,"Live Bands, Acoustic, Indie, Commercial",heartcupcoffee,verify_via_api,"BookMyShow, District",P2,Popular live music cafe-pub
+Hyderabad,Banjara Hills,Lamakaan,Cultural Center,"Folk, Classical, Ghazals, Indie, Acoustic",lamakaan,verify_via_api,Direct / Walk-in,P2,Open cultural space with regular grassroots concerts
+Hyderabad,Hitec City,Mindspace SOCIAL,Live Venue / Bar,"Techno, Indie, Hip-Hop, Bollywood",mindspacesocial,verify_via_api,"SortMyScene, SkillBox",P1,Hosts touring electronic & indie nights
+Hyderabad,Gachibowli / Jubilee Hills,Prism Club & Kitchen / Big Bull,Club,"EDM, Techno, Commercial, Bollywood, Tollywood",prismhyderabad,verify_via_api,"SortMyScene, District",P1,DJ Mag ranked club ecosystem in Hyderabad
+Hyderabad,Gachibowli,SKYHY Live,Live Venue / Bar,"Telugu Live Bands, Bollywood, Acoustic, Sufi",skyhylive,verify_via_api,"District, BookMyShow",P2,Daily live band shows
+Hyderabad,Jubilee Hills,Odeum by Prism / Giggle Water,Club / Lounge,"House, Techno, Commercial, Live Acoustic",odeumbyprism,verify_via_api,"SortMyScene, District",P2,Upscale club & live lounge programming
+Pune,Koregaon Park / Mundhwa,The High Spirits Cafe,Live Venue / Club,"Indie, Rock, Electronic, Hip-Hop, Karaoke, Tribute",thehighspiritscafe,verify_via_api,"SkillBox, BookMyShow, SortMyScene",P1,Legendary Pune live music & touring indie/electronic institution
+Pune,Koregaon Park,antiSOCIAL Pune / FC Road Social,Live Venue / Club,"Techno, Indie, Hip-Hop, Metal, Experimental",antisocialoffline,verified,"SkillBox, SortMyScene",P1,Covered under pan-India @antisocialoffline & @socialoffline
+Pune,Koregaon Park,SWIG - Bar & Eatery,Live Venue / Bar,"Indie, Electronic, Acoustic, Live Bands",swigpune,verify_via_api,"SkillBox, SortMyScene",P1,Long-running live music & DJ spot in KP
+Pune,Koregaon Park,Waters: Bar & Kitchen,Club / Lounge,"Techno, House, Commercial, Bollywood",waterspune,verify_via_api,"SortMyScene, District",P1,Popular techno and weekend DJ venue
+Pune,Mundhwa,The Mills / Mayfield Estate / Orilla,Open-Air Venue / Club,"EDM, Techno, Bollywood, Large Concerts",themills.pune,verify_via_api,"BookMyShow, District, SortMyScene",P1,Major concert and festival ground in Pune
+Pune,Kalyani Nagar / Baner,Cobbler & Crew / The Soundtrack Cafe,Bar / Live Cafe,"Jazz, Indie, Acoustic, Blues",cobblerandcrew,verify_via_api,Direct / Urbanaut,P2,Intimate cocktail & live music sessions
+Pune,Koregaon Park,Dimora / Elrow / Ballr,Club,"Bollywood, Commercial, EDM, Afro House",ballrpune,verify_via_api,"SortMyScene, District",P1,High-capacity Pune nightlife club
+Pune,Shivajinagar / Deccan,Sawai Gandharva / Bal Gandharva Rang Mandir,Cultural Center,"Hindustani Classical, Marathi Natyasangeet, Folk",sawaigandharva,verify_via_api,BookMyShow,P2,Pune's rich classical music ecosystem
+Chennai,Mylapore,Bay 146 (The Savera),Live Venue / Club,"Live Bands, Rock, Commercial, Tamil/Bollywood, Open Mic",bay146chennai,verify_via_api,"BookMyShow, SortMyScene",P1,One of Chennai's most consistent live music & club venues
+Chennai,Alwarpet,Medai - The Stage,Cultural Center / Black Box,"Indie, Carnatic Fusion, Acoustic, Folk, Experimental",medaithestage,verify_via_api,"BookMyShow, SkillBox",P1,"Strong indie, acoustic, and regional arts calendar"
+Chennai,Royapettah,The Music Academy Madras,Cultural Center / Sabha,"Carnatic Classical, Instrumental, Jugalbandi",musicacademychennai,verify_via_api,"Official Site, BookMyShow",P1,Flagship Margazhi Season & year-round Carnatic concerts
+Chennai,Adyar,Unwind Center / The Backyard,Live Space / Cafe,"Indie, Acoustic, Singer-Songwriter, Rock",thebackyardchennai,verify_via_api,"SkillBox, BookMyShow",P2,Grassroots indie music & community gigs
+Chennai,Nungambakkam,Hard Rock Cafe Chennai,Live Venue,"Rock, Tribute, Tamil Indie, Commercial",hardrockcafechennai,verify_via_api,"BookMyShow, District",P1,Regular weekly live bands
+Chennai,Guindy / MRC Nagar,Pasha / Gatsby 2000 / Secret Story,Club,"Techno, Commercial, Kollywood, Bollywood, House",secretstorychennai,verify_via_api,"SortMyScene, District",P1,Active weekend DJ & touring promoter nights
+Chennai,ECR / Panaiyur,Bay 6 Chennai,Beachfront Bar / Live Venue,"Acoustic, Live Bands, House, Sundowners",bay6chennai,verify_via_api,"District, Direct",P2,Weekend beachfront live music
+Chennai,Mylapore / Alwarpet,Narada Gana Sabha / Mylapore Fine Arts,Sabha / Cultural Center,"Carnatic Classical, Devotional, Fusion",naradaganasabha,verify_via_api,"Official Site, BookMyShow",P2,Core classical concert venues (especially Nov-Jan)
+Kolkata,Kalighat / Desopriya Park,Skinny Mo's Jazz Club,Jazz Club,"Jazz, Blues, Indie, World, Acoustic",skinnymosjazzclub,verified,"Official Site, SkillBox, BookMyShow",P1,Kolkata's premier dedicated jazz & live music room
+Kolkata,Park Street,Trincas Restaurant & Bar,Live Venue / Heritage Bar,"Retro, Jazz, Blues, Bollywood, Live Bands",trincasrestaurant,verified,Direct / Walk-in,P1,Iconic Park Street live music institution
+Kolkata,Park Street,AMPM Kolkata,Club / Lounge,"Jazz, House, Techno, Commercial, Live Bands",ampm.kolkata,verified,"District, SortMyScene",P1,High-energy Park Street jazz & DJ room
+Kolkata,Park Street,Someplace Else (The Park),Live Venue / Pub,"Rock, Blues, Indie, Bangla Rock, Tribute Bands",someplaceelsekolkata,verify_via_api,"Direct, BookMyShow",P1,Legendary nightly live rock pub
+Kolkata,Topsia / Park Circus,TopCat CCU,Live Venue / Club,"Indie, Rock, Metal, Techno, Hip-Hop",topcatccu,verify_via_api,"SkillBox, SortMyScene",P1,Major touring indie & electronic music room in Kolkata
+Kolkata,Park Street,Hard Rock Cafe Kolkata,Live Venue,"Rock, Bangla Bands, Sufi, Bollywood",hardrockcafekolkata,verify_via_api,"BookMyShow, District",P1,Weekly live band concerts
+Kolkata,Park Street / Camac St,Roxy / M Bar Kitchen / The Myx,Club,"Commercial, EDM, Bollywood, Techno",mbarkitchen,verify_via_api,"SortMyScene, District",P2,High-frequency club DJ events
+Kolkata,Ballygunge / Southern Ave,Kala Mandir / G.D. Birla Sabhaghar,Cultural Center,"Hindustani Classical, Rabindra Sangeet, Ghazals",kalamandirkolkata,verify_via_api,BookMyShow,P2,Major classical & Bengali music concert halls
+Ahmedabad,Usmanpura,Natarani Amphitheatre / Darpana,Cultural Center,"Classical, Folk, Indie, World, Acoustic",nataraniahmedabad,verify_via_api,"BookMyShow, Official Site",P1,Iconic riverside amphitheatre hosting concerts & recitals
+Ahmedabad,SG Highway / Sindhu Bhavan,The Tent Rooftop Restro & Cafe,Live Music Cafe,"Acoustic, Indie, Bollywood, Sufi, Live Bands",tentrooftoprestrocafe,verify_via_api,Direct / BookMyShow,P1,Nightly live acoustic and band sets
+Ahmedabad,SG Highway / Bopal,Club O7 / YMCA / Karnavati / Concert Grounds,Event Venue,"Garba, Folk, Bollywood, Indie, Touring Concerts",clubo7ahmedabad,verify_via_api,"BookMyShow, District",P2,Major ticketed live music & touring artist venues
+Ahmedabad,Navrangpura / Bodakdev,Scrapyard / The Greenstraw House / Kaffa,Cafe / Cultural Space,"Indie, Acoustic, Open Mic, Singer-Songwriter",kaffacoffeeroasters,verify_via_api,"SkillBox, BookMyShow",P2,Active cafe gig and indie jam circuit
+Ahmedabad,Citywide,Leave No Fingerprints / Misbehaving Beautifully,Collective / Promoter,"Indie, Electronic (Dry-State Underground), Acoustic",leavenofingerprints,verify_via_api,"SkillBox, RSVP",P1,Grassroots Ahmedabad indie & alternative music curators
+Ahmedabad,Citywide,You Comedy Club / Ahmedabad Open Mics,Open Mic / Live Space,"Acoustic, Indie, Spoken Word, Comedy-Music",youcomedyclub,verified,BookMyShow,P2,Frequent live open mics including acoustic sessions
+Ahmedabad,Sindhu Bhavan Road,SBR Social / Live Cafes & Jam Rooms,Cafe / Live Space,"Acoustic, Sufi, Indie, Jam Sessions",sbrliveahmedabad,verify_via_api,"District, BookMyShow",P2,Hub of Ahmedabad's cafe live-music scene
