@@ -1,0 +1,24 @@
+name: Verify Instagram handles
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Verify handles
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python ingest/tools/verify_ig_handles.py ingest/seeds/ig_seeds.csv ig_handles_verified.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ig-handles-verified
+          path: ig_handles_verified.csv
